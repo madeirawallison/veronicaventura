@@ -155,8 +155,8 @@ em.ver { font-style: italic; color: var(--terracota); font-weight: 400; }
 
 /* ---------- Topo / menu ---------- */
 .topo {
-  position: sticky; top: 0; z-index: 50; background: rgba(15, 27, 45, .96); color: var(--off);
-  backdrop-filter: blur(8px);
+  /* Sem backdrop-filter: ele vira bloco de contenção e corta o menu fixo no celular */
+  position: sticky; top: 0; z-index: 50; background: var(--marinho); color: var(--off);
 }
 .topo-inner { display: flex; align-items: center; justify-content: space-between; min-height: var(--topo-h); gap: var(--s-4); }
 .marca { display: inline-flex; align-items: center; gap: var(--s-3); text-decoration: none; min-height: 44px; }
