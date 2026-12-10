@@ -7,10 +7,11 @@
  *  - Fotos: coloque o arquivo em img/ e informe o caminho, por exemplo
  *    "img/ve-hero.jpg". Deixe "" para mostrar o quadro provisório com o
  *    monograma "Vê" (ele já é bonito, não quebra o layout).
- *  - Eventos, resultados e bastidores: copie um bloco { ... } da lista
- *    e troque os dados. Lista vazia ([]) esconde o bloco no site.
- *  - Textos longos (serviços, método, perguntas) estão no index.html,
- *    marcados com comentários "EDITAR".
+ *  - Eventos, resultados e galeria: copie um bloco { ... } da lista
+ *    e troque os dados. Resultados vazios ([]) somem do site.
+ *  - Textos longos estão nas páginas (index, servicos, metodo, sobre,
+ *    contato .html), marcados com comentários "EDITAR".
+ *  - O formulário da página Contato monta a mensagem e abre o WhatsApp.
  */
 window.SITE_CONFIG = {
   whatsapp: "5531998471638",            // DDI + DDD + número, só dígitos
@@ -26,7 +27,9 @@ window.SITE_CONFIG = {
     // Botões gerais (menu, rodapé, botão flutuante)
     padrao: "Olá, Vê! Vim pelo site e quero conversar sobre o marketing do meu negócio.",
     // Prefixo usado pelo raio-x (a lista marcada pela visitante entra depois)
-    raioX: "Olá, Vê! Fiz o raio-x no seu site e quero uma análise do meu perfil. O que mais me trava hoje:"
+    raioX: "Olá, Vê! Fiz o raio-x no seu site e quero uma análise do meu perfil. O que mais me trava hoje:",
+    // Abertura da mensagem do formulário de contato
+    formulario: "Olá, Vê! Preenchi o formulário do seu site."
   },
 
   imagens: {
@@ -57,7 +60,9 @@ window.SITE_CONFIG = {
   //   texto: "Em 3 meses a agenda...", foto: "img/clientes/ana.jpg" }
   resultados: [],
 
-  // Fotos de bastidores. Lista vazia esconde a galeria.
-  // Exemplo: { foto: "img/bastidores/01.jpg", alt: "Vê gravando conteúdo com cliente" }
-  bastidores: []
+  // Galeria (página Sobre). Coloque as fotos em img/galeria/.
+  // Exemplo: { foto: "img/galeria/01.jpg", alt: "Vê gravando conteúdo com cliente", legenda: "Gravação no estúdio" }
+  // Lista vazia mostra os quadros provisórios abaixo (galeriaProvisoria).
+  galeria: [],
+  galeriaProvisoria: ["Bastidores", "Eventos", "Gravações", "Reuniões", "Palco", "Rotina"]
 };

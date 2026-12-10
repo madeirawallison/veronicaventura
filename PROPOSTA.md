@@ -1,6 +1,8 @@
 # Proposta · Site da Verônica Ventura
 
-Preparado pela TW Estratégia Digital em dezembro de 2026.
+Preparado pela TW Estratégia Digital em dezembro de 2026. **Plano Profissional** (hospedagem R$ 89/mês, criação e manutenção grátis, domínio incluso): até 5 páginas, formulário de contato e galeria, Google Meu Negócio configurado e 3 atualizações por mês.
+
+No ar (provisório): https://madeirawallison.github.io/veronicaventura/
 
 ## A ideia
 
@@ -10,63 +12,61 @@ O novo site parte da frase que ela já usa na bio:
 
 > Sua marca tem algo a mostrar. A gente faz ver.
 
-A cliente da Vê não tem um problema de qualidade, tem um problema de visibilidade da qualidade. O site inteiro é construído para a visitante se reconhecer nessa dor, entender que existe um método para resolvê-la e dar o primeiro passo mais fácil possível: **pedir uma análise do perfil pelo WhatsApp**.
+A cliente da Vê não tem um problema de qualidade, tem um problema de visibilidade da qualidade. O site leva a visitante a se reconhecer nessa dor, entender que existe um método e dar o primeiro passo mais fácil possível: **pedir uma análise do perfil pelo WhatsApp**.
 
-O conceito visual é o **visor de câmera** (os quatro cantos de enquadramento), que aparece nas fotos, nos números do método e na palavra "ver". Detalhes completos de paleta, tipografia e tom de voz em `MARCA.md`.
+O conceito visual é o **visor de câmera** (os quatro cantos de enquadramento). Paleta, tipografia e tom de voz em `MARCA.md`.
 
-## Estrutura da página (uma página, com âncoras)
+## As 5 páginas
 
-| Âncora | Seção | Papel na venda |
-| --- | --- | --- |
-| `#inicio` | Hero | Promessa da marca + CTA "Quero uma análise do meu perfil" |
-| `#manifesto` | Manifesto | Gera identificação: "Você não precisa postar mais" |
-| `#raio-x` | Raio-x rápido | Checklist interativo: a visitante marca o que trava o perfil e a mensagem do WhatsApp já vai com o diagnóstico |
-| `#servicos` | Serviços | Seis serviços com "o que inclui" e "para quem é" |
-| `#metodo` | Método | Quatro etapas: Enxergar, Posicionar, Mostrar, Medir e ajustar |
-| `#provas` | Provas | Eventos (LBE, Conexão Social Media, Sebrae Play, Emprende BH), resultados, bastidores e frases da Vê |
-| `#sobre` | Sobre a Vê | "Pode me chamar de Vê", bio e valores |
-| `#nichos` | Para quem | Beleza em destaque, depois empreendedoras, negócios locais e marcas pessoais |
-| `#perguntas` | Perguntas frequentes | Quebra objeções (preço, prazo, aparecer em vídeo, atendimento online) |
-| `#contato` | CTA final | "Vamos fazer o mundo ver?" |
+| Página | Arquivo | Conteúdo | Papel na venda |
+| --- | --- | --- | --- |
+| Início | `index.html` | Hero, manifesto, raio-x do perfil, resumo dos 6 serviços, método em 4 etapas, eventos, CTA | Gera identificação e leva à análise |
+| Serviços | `servicos.html` | 6 serviços com "o que inclui" e "para quem é", nichos atendidos | Mostra o que ela faz e para quem; cada serviço leva ao formulário já preenchido |
+| Método | `metodo.html` | Enxergar, Posicionar, Mostrar, Medir e ajustar, com o que a cliente recebe em cada etapa; como funciona a análise | Prova que existe processo, não improviso |
+| Sobre a Vê | `sobre.html` | Bio, valores, eventos e palcos, resultados de clientes, **galeria** com ampliação de foto | Autoridade e proximidade |
+| Contato | `contato.html` | **Formulário de contato** (nome, Instagram, área, serviço, mensagem), canais, perguntas frequentes | Converte quem ainda tem dúvida |
 
 Recursos de conversão:
 
-- CTA principal repetido em 6 pontos, sempre com mensagem pronta para o WhatsApp `55 31 99847-1638`.
-- Botão flutuante de WhatsApp que aparece depois do hero.
-- Raio-x que já entrega à Vê a dor da cliente na primeira mensagem.
-- Campo opcional para Meta Pixel (`metaPixelId` em `js/config.js`), que registra "Contact" a cada clique no WhatsApp.
+- CTA "Quero uma análise do meu perfil" em todas as páginas, com mensagem pronta para o WhatsApp `55 31 99847-1638`.
+- Raio-x no início: a visitante marca o que trava o perfil e a mensagem já chega com o diagnóstico.
+- Formulário de contato que monta a mensagem e abre o WhatsApp da Vê (não precisa de servidor nem de e-mail).
+- Botão flutuante de WhatsApp em todas as páginas.
+- Campo para Meta Pixel (`metaPixelId` em `js/config.js`): registra "Contact" nos cliques do WhatsApp e "Lead" no envio do formulário.
 
-Padrões técnicos atendidos: celular primeiro, sem rolagem horizontal, WCAG AA (contraste, foco visível, skip link, `<main>`, títulos em ordem, alvos de 44 px, menu mobile com Esc e foco preso, `prefers-reduced-motion`), espaçamento em base 4, meta description e Open Graph com imagem própria (`img/og.png`).
+Padrões técnicos: celular primeiro, sem rolagem horizontal, WCAG AA (contraste, foco visível, skip link, `<main>`, títulos em ordem, alvos de 44 px, menu mobile com Esc e foco preso, `prefers-reduced-motion`, erros de formulário anunciados), espaçamento em base 4, meta description, Open Graph e canonical por página, `sitemap.xml`.
 
 ## O que é provisório e está fácil de trocar
 
-Tudo fica em `js/config.js`:
+Tudo em `js/config.js`:
 
-- **Fotos:** `imagens.hero`, `imagens.sobre`. Sem foto, o site mostra um quadro com o monograma "Vê" que já está no padrão da marca.
-- **Eventos:** cada evento aceita uma foto. Sem foto, aparece a sigla do evento.
-- **Resultados e bastidores:** as listas começam vazias e os blocos ficam escondidos. Basta preencher para aparecerem.
+- **Fotos:** `imagens.hero`, `imagens.sobre`. Sem foto, aparece o quadro com o monograma "Vê".
+- **Galeria:** lista `galeria` com foto, descrição e legenda. Vazia, mostra 6 quadros provisórios.
+- **Eventos:** cada evento aceita foto. Sem foto, aparece a sigla.
+- **Resultados:** começa vazia e o bloco fica escondido.
 - **Mensagens do WhatsApp**, número e Instagram.
 
-Textos longos (serviços, método, bio, perguntas) estão no `index.html`, marcados com comentários `EDITAR`.
-
-Não usamos as imagens do site do Canva: não dá para confirmar quais são fotos dela e quais são elementos do Canva, e as fotos novas que ela vai mandar devem ter qualidade melhor. Se o Wallison quiser, dá para baixar as duas fotos dela do Canva e usar como provisórias.
+Textos longos ficam em cada página, marcados com comentários `EDITAR`.
 
 ## O que falta a cliente mandar
 
-1. **Fotos dela** (prioridade): 1 retrato vertical para o topo, 1 foto de bastidor para o "Sobre", de preferência em alta resolução.
-2. **Fotos dos eventos** (LBE, Conexão Social Media, Sebrae Play, Emprende BH) e o papel dela em cada um (palestrante, premiada, convidada, participante).
-3. **Depoimentos e resultados** de 3 a 6 clientes, com nome, negócio, cidade e autorização para publicar. Prints de antes e depois ajudam muito.
-4. **Confirmar o método:** ela tem um destaque "Método" no Instagram. Se o método dela tem outro nome ou outras etapas, trocamos.
-5. **Confirmar a lista de serviços** e se algum deve sair (por exemplo, identidade visual ou mentoria).
-6. **Bio:** revisar o texto do "Sobre", incluir formação, tempo de mercado e cidade, se ela quiser.
-7. **Logo**, se existir. Hoje o site usa o monograma "Vê" criado pela TW.
-8. **Domínio** (por exemplo `veronicaventura.com.br`) e quem vai registrar.
+1. **Fotos dela** (prioridade): 1 retrato vertical para o início, 1 foto de bastidor para o "Sobre".
+2. **Galeria:** de 6 a 12 fotos de bastidores, eventos, gravações e rotina.
+3. **Fotos dos eventos** (LBE, Conexão Social Media, Sebrae Play, Emprende BH) e o papel dela em cada um.
+4. **Depoimentos e resultados** de 3 a 6 clientes, com autorização para publicar.
+5. **Confirmar o método** e a lista de serviços.
+6. **Bio:** revisar o "Sobre" (formação, tempo de mercado, cidade).
+7. **Logo**, se existir.
+8. **Google Meu Negócio:** acesso (ou convite como administrador) ao perfil da empresa no Google, ou os dados para criar: nome, categoria, endereço ou área de atendimento, horário e fotos.
 
-## Próximos passos sugeridos
+## Domínio
 
-1. Wallison apresenta o site à Verônica com as capturas em `capturas/`.
-2. Com o OK, criar o repositório no GitHub (madeirawallison/veronicaventura) e publicar no GitHub Pages para ela navegar no celular.
-3. Trocar placeholders conforme os materiais chegarem.
-4. Registrar o domínio, apontar para o GitHub Pages e atualizar `og:url` e a imagem OG com o endereço completo.
-5. Ligar o Meta Pixel e criar um anúncio simples de "análise de perfil gratuita" para profissionais da beleza em BH, apontando para o `#raio-x`.
-6. Depois de 30 dias, medir cliques no WhatsApp por seção e ajustar.
+`veronicaventura.com.br` está livre no Registro.br (consulta de 10/12/2026). Precisa ser registrado no CPF ou CNPJ dela. Depois: arquivo `CNAME`, DNS para o GitHub Pages e troca do endereço base nas 5 páginas e no `sitemap.xml`.
+
+## Próximos passos
+
+1. Apresentar o site e as capturas de `capturas/` à Verônica.
+2. Registrar o domínio e ligar ao site.
+3. Trocar placeholders conforme os materiais chegarem (conta nas 3 atualizações do mês).
+4. Configurar o Google Meu Negócio.
+5. Ligar o Meta Pixel e testar um anúncio de "análise de perfil" para profissionais da beleza apontando para o raio-x.

@@ -6,48 +6,45 @@
   <title>Verônica Ventura | Estratégia, conteúdo e gestão de Instagram</title>
   <meta name="description" content="Sua marca tem algo a mostrar. A gente faz ver. Estratégia, conteúdo e gestão de redes sociais para profissionais da beleza e empreendedoras. Peça uma análise do seu perfil.">
   <meta name="theme-color" content="#0F1B2D">
-
-  <!-- Open Graph: troque og:url e a imagem quando houver domínio -->
+  <!-- Endereço base: troque madeirawallison.github.io/veronicaventura pelo domínio quando houver (em todas as páginas e no sitemap.xml) -->
+  <link rel="canonical" href="https://madeirawallison.github.io/veronicaventura/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Verônica Ventura">
+  <meta property="og:url" content="https://madeirawallison.github.io/veronicaventura/">
   <meta property="og:title" content="Verônica Ventura | Sua marca tem algo a mostrar. A gente faz ver.">
   <meta property="og:description" content="Estratégia, conteúdo e gestão de Instagram para quem entrega muito e ainda não é vista do tamanho que merece. Peça uma análise do seu perfil.">
-  <meta property="og:image" content="img/og.png">
+  <meta property="og:image" content="https://madeirawallison.github.io/veronicaventura/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Verônica Ventura. Sua marca tem algo a mostrar. A gente faz ver.">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-pagina="inicio">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="topo" id="topo">
+  <header class="topo">
     <div class="container topo-inner">
-      <a class="marca" href="#inicio" aria-label="Verônica Ventura, voltar ao início">
+      <a class="marca" href="index.html" aria-label="Verônica Ventura, página inicial">
         <span class="marca-mono" aria-hidden="true">Vê</span>
         <span class="marca-nome">Verônica Ventura</span>
       </a>
-
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
         <span class="menu-btn-icone" aria-hidden="true"><span></span><span></span></span>
         <span class="menu-btn-texto">Menu</span>
       </button>
-
-      <nav class="menu" id="menu" aria-label="Seções do site">
+      <nav class="menu" id="menu" aria-label="Páginas do site">
         <ul>
-          <li><a href="#manifesto">Manifesto</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#metodo">Método</a></li>
-          <li><a href="#provas">Provas</a></li>
-          <li><a href="#sobre">Sobre a Vê</a></li>
-          <li><a href="#perguntas">Perguntas</a></li>
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="sobre.html">Sobre a Vê</a></li>
+          <li><a href="contato.html">Contato</a></li>
         </ul>
         <a class="btn btn-claro menu-cta" data-wa="analise" href="https://wa.me/5531998471638">Quero uma análise</a>
       </nav>
@@ -56,7 +53,6 @@
 
   <main id="conteudo" tabindex="-1">
 
-    <!-- ===================== HERO ===================== -->
     <section class="hero" id="inicio" aria-labelledby="hero-titulo">
       <div class="container hero-grid">
         <div class="hero-texto">
@@ -72,13 +68,12 @@
               <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5c.3 2.4 2.1 4.2 4.5 4.6l1.2-1.1 1.8.8-.4 1.7c-4 .3-7.6-3.3-7.3-7.3l1.7-.4.8 1.8L9 9.5Z" fill="currentColor"/></svg>
               Quero uma análise do meu perfil
             </a>
-            <a class="btn btn-linha" href="#servicos">Ver os serviços</a>
+            <a class="btn btn-linha" href="servicos.html">Ver os serviços</a>
           </div>
           <p class="hero-nota">Conversa pelo WhatsApp, sem compromisso.</p>
         </div>
-
         <div class="hero-foto">
-          <!-- Foto: definida em js/config.js (imagens.hero). Sem foto, aparece o quadro com o monograma. -->
+          <!-- Foto: js/config.js (imagens.hero) -->
           <figure class="foto visor" data-img="hero" data-alt="Verônica Ventura, estrategista de marketing e comunicação">
             <div class="foto-provisoria" aria-hidden="true">
               <span class="foto-mono">Vê</span>
@@ -90,7 +85,6 @@
       </div>
     </section>
 
-    <!-- Faixa de ideias (decorativa: o mesmo texto aparece no manifesto) -->
     <div class="faixa" aria-hidden="true">
       <div class="faixa-trilho">
         <span>Estratégia</span><span>Conteúdo</span><span>Gestão</span><span>Posicionamento</span><span>Feito é melhor que perfeito</span>
@@ -98,7 +92,6 @@
       </div>
     </div>
 
-    <!-- ===================== MANIFESTO ===================== -->
     <section class="secao manifesto" id="manifesto" aria-labelledby="manifesto-titulo">
       <div class="container estreito">
         <p class="sobretitulo">Manifesto</p>
@@ -114,7 +107,6 @@
       </div>
     </section>
 
-    <!-- ===================== RAIO-X ===================== -->
     <section class="secao raiox" id="raio-x" aria-labelledby="raiox-titulo">
       <div class="container raiox-grid">
         <div>
@@ -122,7 +114,6 @@
           <h2 id="raiox-titulo" class="titulo-lg">Qual desses pontos está travando o seu perfil hoje?</h2>
           <p class="texto-apoio">Marque o que acontece com você. Leva 20 segundos e a Vê já recebe o seu diagnóstico inicial junto com a mensagem.</p>
         </div>
-
         <form class="raiox-form" id="raiox-form" onsubmit="return false">
           <fieldset>
             <legend class="sr-only">Pontos que travam o seu perfil</legend>
@@ -136,279 +127,68 @@
           </fieldset>
           <div class="raiox-resultado">
             <p id="raiox-texto" aria-live="polite">Marque pelo menos um ponto para ver o seu resultado.</p>
-            <a class="btn btn-principal" id="raiox-cta" data-wa="raioX" href="https://wa.me/5531998471638">Quero uma análise do meu perfil</a>
+            <a class="btn btn-principal" id="raiox-cta" data-wa="analise" href="https://wa.me/5531998471638">Quero uma análise do meu perfil</a>
           </div>
         </form>
       </div>
     </section>
 
-    <!-- ===================== SERVIÇOS ===================== -->
-    <section class="secao servicos" id="servicos" aria-labelledby="servicos-titulo">
+    <section class="secao servicos" aria-labelledby="servicos-titulo">
       <div class="container">
         <div class="cabeca-secao">
           <p class="sobretitulo">Serviços</p>
           <h2 id="servicos-titulo" class="titulo-lg">Seis formas de colocar o seu negócio em <em class="ver">foco</em>.</h2>
-          <p class="texto-apoio">Do diagnóstico à gestão completa: você escolhe até onde quer ir, a gente cuida para que cada passo apareça no seu resultado.</p>
+          <p class="texto-apoio">Do diagnóstico à gestão completa: você escolhe até onde quer ir.</p>
         </div>
-
-        <!-- EDITAR: serviços. Cada <article> é um cartão. -->
-        <div class="cards-servicos">
-          <article class="servico destaque">
-            <p class="servico-tag">Comece por aqui</p>
-            <h3>Análise de Perfil</h3>
-            <p>Descubra o que está impedindo o seu Instagram de atrair clientes e o que ajustar primeiro.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Leitura de bio, destaques, feed e linha de conteúdo</li>
-              <li>Os pontos que mais travam a sua venda hoje</li>
-              <li>Prioridades claras do que mudar, em ordem</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para quem posta, se esforça e ainda não vê o retorno em clientes.</p>
-            <a class="btn btn-claro" data-wa="analise" href="https://wa.me/5531998471638">Quero minha análise</a>
-          </article>
-
-          <article class="servico">
-            <h3>Gestão de Redes Sociais</h3>
-            <p>Deixe o conteúdo com a gente e foque no que faz o seu negócio crescer.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Planejamento mensal de conteúdo</li>
-              <li>Criação de posts, carrosséis e legendas</li>
-              <li>Publicação, acompanhamento e relatório</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para quem já entendeu que precisa estar presente e não tem tempo de fazer sozinha.</p>
-          </article>
-
-          <article class="servico">
-            <h3>Estratégia e Posicionamento</h3>
-            <p>Antes de mudar o que você entrega, é preciso mudar como o mercado te enxerga.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Público, diferencial e proposta de valor</li>
-              <li>Pilares de conteúdo e tom de voz</li>
-              <li>Ajuste de bio, destaques e perfil</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para quem é confundida com "mais uma" e quer sair da briga por preço.</p>
-          </article>
-
-          <article class="servico">
-            <h3>Produção de Conteúdo</h3>
-            <p>Conteúdo que conversa com quem compra, não só com quem curte.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Roteiros de reels e stories</li>
-              <li>Carrosséis com estratégia de venda</li>
-              <li>Direção para fotos e vídeos de bastidor</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para quem tem muito a mostrar e trava na hora de transformar isso em post.</p>
-          </article>
-
-          <article class="servico">
-            <h3>Identidade Visual</h3>
-            <p>Uma imagem que comunica o valor do seu trabalho antes de você falar o preço.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Paleta, tipografia e estilo de imagem</li>
-              <li>Modelos de posts e stories para o dia a dia</li>
-              <li>Guia simples para manter tudo consistente</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para quem está começando ou sente que o perfil não acompanha o nível do atendimento.</p>
-          </article>
-
-          <article class="servico">
-            <h3>Consultoria e Mentoria</h3>
-            <p>Direção estratégica para você fazer com as próprias mãos, sem achismo.</p>
-            <h4>O que inclui</h4>
-            <ul>
-              <li>Encontros individuais com a Vê</li>
-              <li>Plano de ação sob medida para o seu negócio</li>
-              <li>Acompanhamento e ajustes ao longo do caminho</li>
-            </ul>
-            <h4>Para quem é</h4>
-            <p>Para empreendedoras que querem aprender a conduzir o próprio marketing.</p>
-          </article>
-        </div>
+        <ul class="resumo-servicos">
+          <li><a href="servicos.html#analise"><span class="rs-num">01</span><span class="rs-nome">Análise de Perfil</span><span class="rs-texto">O que trava o seu Instagram e o que ajustar primeiro.</span></a></li>
+          <li><a href="servicos.html#gestao"><span class="rs-num">02</span><span class="rs-nome">Gestão de Redes Sociais</span><span class="rs-texto">Planejamento, criação, publicação e relatório.</span></a></li>
+          <li><a href="servicos.html#posicionamento"><span class="rs-num">03</span><span class="rs-nome">Estratégia e Posicionamento</span><span class="rs-texto">Para sair da briga por preço.</span></a></li>
+          <li><a href="servicos.html#conteudo"><span class="rs-num">04</span><span class="rs-nome">Produção de Conteúdo</span><span class="rs-texto">Roteiros, reels e carrosséis que vendem.</span></a></li>
+          <li><a href="servicos.html#identidade"><span class="rs-num">05</span><span class="rs-nome">Identidade Visual</span><span class="rs-texto">Uma imagem à altura do seu atendimento.</span></a></li>
+          <li><a href="servicos.html#consultoria"><span class="rs-num">06</span><span class="rs-nome">Consultoria e Mentoria</span><span class="rs-texto">Direção para você fazer com as próprias mãos.</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ===================== MÉTODO ===================== -->
-    <section class="secao metodo" id="metodo" aria-labelledby="metodo-titulo">
+    <section class="secao metodo" aria-labelledby="metodo-titulo">
       <div class="container">
         <div class="cabeca-secao">
           <p class="sobretitulo">Método</p>
           <h2 id="metodo-titulo" class="titulo-lg">Do perfil invisível ao negócio que é <em class="ver">visto</em>.</h2>
-          <p class="texto-apoio">Quatro etapas para tirar o seu marketing do improviso. Nada de postar por postar.</p>
         </div>
-
-        <!-- EDITAR: etapas do método -->
         <ol class="etapas">
-          <li class="etapa">
-            <span class="etapa-num visor" aria-hidden="true">01</span>
-            <h3>Enxergar</h3>
-            <p>Diagnóstico do perfil, do negócio e do público. A gente olha o que você já tem e o que está escondendo o seu valor.</p>
-          </li>
-          <li class="etapa">
-            <span class="etapa-num visor" aria-hidden="true">02</span>
-            <h3>Posicionar</h3>
-            <p>Definição de diferencial, mensagem e tom de voz. Você para de ser "mais uma" e passa a ser a escolha certa.</p>
-          </li>
-          <li class="etapa">
-            <span class="etapa-num visor" aria-hidden="true">03</span>
-            <h3>Mostrar</h3>
-            <p>Planejamento e produção de conteúdo com intenção: cada post tem um papel na jornada até o orçamento.</p>
-          </li>
-          <li class="etapa">
-            <span class="etapa-num visor" aria-hidden="true">04</span>
-            <h3>Medir e ajustar</h3>
-            <p>Gestão contínua, leitura dos números que importam e ajustes de rota. Feito é melhor que perfeito, e melhorado é melhor ainda.</p>
-          </li>
+          <li class="etapa"><span class="etapa-num visor" aria-hidden="true">01</span><h3>Enxergar</h3><p>Diagnóstico do perfil, do negócio e do público.</p></li>
+          <li class="etapa"><span class="etapa-num visor" aria-hidden="true">02</span><h3>Posicionar</h3><p>Diferencial, mensagem e tom de voz.</p></li>
+          <li class="etapa"><span class="etapa-num visor" aria-hidden="true">03</span><h3>Mostrar</h3><p>Conteúdo com intenção, do post ao orçamento.</p></li>
+          <li class="etapa"><span class="etapa-num visor" aria-hidden="true">04</span><h3>Medir e ajustar</h3><p>Gestão contínua e os números que importam.</p></li>
         </ol>
-
         <div class="metodo-cta">
-          <a class="btn btn-claro" data-wa="analise" href="https://wa.me/5531998471638">Começar pela etapa 1: análise do meu perfil</a>
+          <a class="btn btn-claro" href="metodo.html">Conhecer o método em detalhe</a>
         </div>
       </div>
     </section>
 
-    <!-- ===================== PROVAS ===================== -->
-    <section class="secao provas" id="provas" aria-labelledby="provas-titulo">
+    <section class="secao provas" aria-labelledby="provas-titulo">
       <div class="container">
         <div class="cabeca-secao">
           <p class="sobretitulo">Provas</p>
           <h2 id="provas-titulo" class="titulo-lg">Quem está no palco também está nos <em class="ver">bastidores</em>.</h2>
-          <p class="texto-apoio">Eventos, resultados de clientes e a rotina de quem vive marketing todos os dias.</p>
         </div>
-
         <h3 class="subtitulo">Eventos e palcos</h3>
         <!-- Preenchido por js/main.js a partir de SITE_CONFIG.eventos -->
-        <ul class="eventos" id="lista-eventos"></ul>
-
-        <div class="bloco-resultados" id="bloco-resultados" hidden>
+        <ul class="eventos" data-lista="eventos" data-nivel="4"></ul>
+        <div class="bloco-resultados" data-bloco="resultados" hidden>
           <h3 class="subtitulo">Resultados de clientes</h3>
-          <div class="resultados" id="lista-resultados"></div>
+          <div class="resultados" data-lista="resultados"></div>
         </div>
-
-        <div class="bloco-bastidores" id="bloco-bastidores" hidden>
-          <h3 class="subtitulo">Bastidores</h3>
-          <ul class="bastidores" id="lista-bastidores"></ul>
-        </div>
-
-        <h3 class="subtitulo">Ideias que a Vê defende</h3>
-        <ul class="frases">
-          <li><blockquote>Seu Instagram é uma extensão do seu negócio.</blockquote></li>
-          <li><blockquote>Número de seguidor não é métrica de sucesso.</blockquote></li>
-          <li><blockquote>Não te falta tempo, te falta gestão.</blockquote></li>
-          <li><blockquote>Feito é melhor que perfeito.</blockquote></li>
-        </ul>
-
         <p class="provas-insta">
-          <a class="link-seta" data-insta href="https://www.instagram.com/veronicaventura.mkt/" target="_blank" rel="noopener">Ver resultados e bastidores no Instagram<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="link-seta" href="sobre.html#galeria">Ver bastidores e galeria</a>
         </p>
       </div>
     </section>
 
-    <!-- ===================== SOBRE ===================== -->
-    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
-      <div class="container sobre-grid">
-        <figure class="foto visor" data-img="sobre" data-alt="Verônica Ventura nos bastidores do trabalho">
-          <div class="foto-provisoria foto-provisoria-clara" aria-hidden="true">
-            <span class="foto-mono">Vê</span>
-            <span class="foto-legenda">Bastidores</span>
-          </div>
-        </figure>
-
-        <div class="sobre-texto">
-          <p class="sobretitulo">Sobre a Vê</p>
-          <h2 id="sobre-titulo" class="titulo-lg">Pode me chamar de <em class="ver">Vê</em>.</h2>
-          <!-- EDITAR: biografia provisória, confirmar com a cliente -->
-          <p>Verônica Ventura é estrategista de marketing e comunicação. Cuida da estratégia, do conteúdo e da gestão de marcas que têm muito a mostrar, principalmente de profissionais e empresárias da beleza.</p>
-          <p>Ela acredita que posicionamento vem antes de post, que constância vence perfeição e que fé e trabalho andam juntos. Está nos eventos de negócios, nos bastidores das clientes e na rotina de quem empreende, porque é de perto que se enxerga o que precisa aparecer.</p>
-          <ul class="valores">
-            <li><strong>Estratégia antes de estética.</strong> Bonito é bom. Bonito que vende é melhor.</li>
-            <li><strong>Verdade antes de tendência.</strong> O seu maior diferencial é ser você.</li>
-            <li><strong>Gestão, não sorte.</strong> Resultado vem de processo e acompanhamento.</li>
-          </ul>
-          <a class="link-seta" data-insta href="https://www.instagram.com/veronicaventura.mkt/" target="_blank" rel="noopener">@veronicaventura.mkt<span class="sr-only"> no Instagram (abre em nova aba)</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== NICHOS ===================== -->
-    <section class="secao nichos" id="nichos" aria-labelledby="nichos-titulo">
-      <div class="container">
-        <div class="cabeca-secao">
-          <p class="sobretitulo">Para quem</p>
-          <h2 id="nichos-titulo" class="titulo-lg">Feito para quem vive do próprio talento.</h2>
-        </div>
-
-        <!-- EDITAR: nichos atendidos -->
-        <div class="nichos-grid">
-          <article class="nicho nicho-principal">
-            <h3>Beleza e estética</h3>
-            <p>O nicho que a Vê mais conhece por dentro: agenda, sazonalidade, concorrência por preço e o desafio de mostrar técnica no Instagram.</p>
-            <ul class="tags">
-              <li>Estética</li><li>Cabelo</li><li>Unhas</li><li>Sobrancelhas e cílios</li><li>Maquiagem</li><li>Clínicas e spas</li>
-            </ul>
-          </article>
-          <article class="nicho">
-            <h3>Empreendedoras e prestadoras de serviço</h3>
-            <p>Quem vende o próprio conhecimento e precisa que o perfil transmita confiança antes da primeira conversa.</p>
-          </article>
-          <article class="nicho">
-            <h3>Negócios locais</h3>
-            <p>Lojas, estúdios e espaços que querem ser lembrados no bairro e na cidade.</p>
-          </article>
-          <article class="nicho">
-            <h3>Marcas pessoais e especialistas</h3>
-            <p>Profissionais que querem ser referência no que fazem e transformar autoridade em agenda.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== PERGUNTAS ===================== -->
-    <section class="secao perguntas" id="perguntas" aria-labelledby="perguntas-titulo">
-      <div class="container estreito">
-        <p class="sobretitulo">Perguntas frequentes</p>
-        <h2 id="perguntas-titulo" class="titulo-lg">Antes de chamar, você pode querer saber.</h2>
-
-        <!-- EDITAR: perguntas e respostas -->
-        <div class="faq">
-          <details>
-            <summary>Como funciona a análise de perfil?</summary>
-            <p>Você manda o seu @ pelo WhatsApp, a Vê olha o perfil com calma (bio, destaques, feed e conteúdo) e devolve os pontos que estão travando a sua venda, com as prioridades do que ajustar primeiro.</p>
-          </details>
-          <details>
-            <summary>Vocês atendem só profissionais da beleza?</summary>
-            <p>Não. A beleza é o nicho que a Vê mais conhece, mas o método funciona para empreendedoras, prestadoras de serviço, negócios locais e marcas pessoais.</p>
-          </details>
-          <details>
-            <summary>O atendimento é online?</summary>
-            <p>Sim. A estratégia, o planejamento e a gestão acontecem online, então dá para atender negócios de qualquer cidade.</p>
-          </details>
-          <details>
-            <summary>Eu preciso aparecer nos vídeos?</summary>
-            <p>Aparecer ajuda a gerar confiança, mas ninguém é obrigada a virar influenciadora. A gente encontra o formato em que você se sente bem e que ainda assim mostra o seu trabalho.</p>
-          </details>
-          <details>
-            <summary>Em quanto tempo eu vejo resultado?</summary>
-            <p>Os ajustes de perfil e posicionamento costumam mudar a percepção logo nas primeiras semanas. Resultado consistente em clientes vem com constância e gestão, mês a mês. A Vê não promete número mágico de seguidores.</p>
-          </details>
-          <details>
-            <summary>Quanto custa?</summary>
-            <p>Depende do que o seu negócio precisa agora. Por isso o primeiro passo é a análise do perfil: com ela fica claro qual serviço faz sentido e o investimento de cada um.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== CTA FINAL ===================== -->
-    <section class="cta-final" id="contato" aria-labelledby="cta-titulo">
+    <section class="cta-final" aria-labelledby="cta-titulo">
       <div class="container estreito cta-final-inner">
         <span class="cta-mono visor" aria-hidden="true">Vê</span>
         <h2 id="cta-titulo" class="titulo-xl">Seu negócio já tem algo a mostrar. Vamos fazer o mundo <em class="ver">ver</em>?</h2>
@@ -424,11 +204,16 @@
         <p class="rodape-marca">Verônica Ventura</p>
         <p>Marketing e Comunicação. Estratégia, conteúdo e gestão.</p>
       </div>
-      <ul class="rodape-links">
-        <li><a data-wa="padrao" href="https://wa.me/5531998471638">WhatsApp</a></li>
-        <li><a data-insta href="https://www.instagram.com/veronicaventura.mkt/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (abre em nova aba)</span></a></li>
-        <li><a href="#inicio">Voltar ao topo</a></li>
-      </ul>
+      <nav aria-label="Rodapé">
+        <ul class="rodape-links">
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a data-wa="padrao" href="https://wa.me/5531998471638">WhatsApp</a></li>
+          <li><a data-insta href="https://www.instagram.com/veronicaventura.mkt/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (abre em nova aba)</span></a></li>
+        </ul>
+      </nav>
     </div>
     <div class="container rodape-base">
       <p>© <span id="ano">2026</span> Verônica Ventura. Todos os direitos reservados.</p>
