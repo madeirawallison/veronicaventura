@@ -1,0 +1,63 @@
+/*
+ * ============================================================
+ *  CONFIGURAÇÃO DO SITE VERÔNICA VENTURA · edite só este arquivo
+ * ============================================================
+ *  - Contato: troque whatsapp e instagram aqui; todos os botões do site
+ *    passam a usar os novos dados.
+ *  - Fotos: coloque o arquivo em img/ e informe o caminho, por exemplo
+ *    "img/ve-hero.jpg". Deixe "" para mostrar o quadro provisório com o
+ *    monograma "Vê" (ele já é bonito, não quebra o layout).
+ *  - Eventos, resultados e bastidores: copie um bloco { ... } da lista
+ *    e troque os dados. Lista vazia ([]) esconde o bloco no site.
+ *  - Textos longos (serviços, método, perguntas) estão no index.html,
+ *    marcados com comentários "EDITAR".
+ */
+window.SITE_CONFIG = {
+  whatsapp: "5531998471638",            // DDI + DDD + número, só dígitos
+  instagram: "veronicaventura.mkt",     // sem @
+  dominio: "",                          // ex.: "veronicaventura.com.br" quando houver
+
+  // Meta Pixel (Gerenciador de Eventos). Deixe "" para desligar.
+  metaPixelId: "",
+
+  mensagens: {
+    // CTA principal: "Quero uma análise do meu perfil"
+    analise: "Olá, Vê! Vim pelo site e quero uma análise do meu perfil. Meu Instagram é: @",
+    // Botões gerais (menu, rodapé, botão flutuante)
+    padrao: "Olá, Vê! Vim pelo site e quero conversar sobre o marketing do meu negócio.",
+    // Prefixo usado pelo raio-x (a lista marcada pela visitante entra depois)
+    raioX: "Olá, Vê! Fiz o raio-x no seu site e quero uma análise do meu perfil. O que mais me trava hoje:"
+  },
+
+  imagens: {
+    hero: "",        // retrato vertical 4:5 da Vê (ex.: "img/ve-hero.jpg")
+    sobre: "",       // retrato vertical 4:5, de preferência em bastidor
+    metodo: ""       // opcional: foto horizontal de trabalho/reunião
+  },
+
+  // Eventos e palcos. foto: "" mostra o quadro provisório.
+  eventos: [
+    { nome: "Legacy Business Experience", sigla: "LBE",
+      texto: "Imersão de negócios para empresárias. A Vê esteve no palco do evento.",
+      foto: "" },
+    { nome: "Conexão Social Media", sigla: "CSM",
+      texto: "Encontro de profissionais de social media e marketing digital.",
+      foto: "" },
+    { nome: "Sebrae Play", sigla: "SP",
+      texto: "Conteúdo de empreendedorismo e marketing com o Sebrae.",
+      foto: "" },
+    { nome: "Emprende BH", sigla: "EBH",
+      texto: "Evento de empreendedorismo de Belo Horizonte.",
+      foto: "" }
+  ],
+
+  // Resultados e depoimentos de clientes. Lista vazia esconde o bloco.
+  // Exemplo:
+  // { nome: "Ana Souza", negocio: "Studio de sobrancelhas", cidade: "BH",
+  //   texto: "Em 3 meses a agenda...", foto: "img/clientes/ana.jpg" }
+  resultados: [],
+
+  // Fotos de bastidores. Lista vazia esconde a galeria.
+  // Exemplo: { foto: "img/bastidores/01.jpg", alt: "Vê gravando conteúdo com cliente" }
+  bastidores: []
+};
