@@ -58,7 +58,41 @@ window.SITE_CONFIG = {
   // Exemplo:
   // { nome: "Ana Souza", negocio: "Studio de sobrancelhas", cidade: "BH",
   //   texto: "Em 3 meses a agenda...", foto: "img/clientes/ana.jpg" }
+  // Também aceita instagram: "anasouza.studio" (sem @) para linkar o perfil.
   resultados: [],
+
+  // ---------- Blocos de prova (todos somem do site enquanto a lista estiver vazia) ----------
+
+  // Números da trajetória, embaixo dos botões do início. Use só números reais.
+  // Exemplo: { valor: "+6 anos", rotulo: "de marketing" }, { valor: "+80", rotulo: "marcas atendidas" }
+  numeros: [],
+
+  // Faixa "Marcas que confiam" (início). Logo em img/marcas/, de preferência PNG ou SVG sem fundo.
+  // Sem logo, aparece o nome escrito.
+  // Exemplo: { nome: "Studio Ana Souza", logo: "img/marcas/ana-souza.png" }
+  marcas: [],
+
+  // Portfólio: perfis que a Vê cuida (início). Peça autorização à cliente antes.
+  // avatar: foto do perfil (img/perfis/...). posts: até 3 prints de posts (opcional).
+  // Exemplo:
+  // { usuario: "studioanasouza", nome: "Studio Ana Souza", nicho: "Sobrancelhas",
+  //   bio: "Design de sobrancelhas em BH\nAgenda pelo link", seguidores: "12,4 mil",
+  //   avatar: "img/perfis/ana.jpg", posts: ["img/perfis/ana-1.jpg", "img/perfis/ana-2.jpg", "img/perfis/ana-3.jpg"] }
+  perfis: [],
+
+  // Vídeos produzidos (início), separados por nicho.
+  // arquivo: vídeo .mp4 em img/videos/ (toca no próprio site)  OU  link: endereço do reel no Instagram.
+  // capa: imagem vertical 9:16 (opcional; sem capa aparece um quadro com o nicho).
+  // Exemplo: { nicho: "Estética", titulo: "Bastidores da clínica", capa: "img/videos/estetica.jpg",
+  //            arquivo: "img/videos/estetica.mp4" }
+  videos: [],
+
+  // Perguntas extras na página Contato, para respostas comerciais.
+  // Sugestões para a Vê responder: "Tem fidelidade ou contrato mínimo?",
+  // "Qual o horário de atendimento?", "Como eu acompanho as entregas e aprovo os posts?",
+  // "Vocês atendem fora de BH?"
+  // Exemplo: { pergunta: "Tem fidelidade?", resposta: "O contrato mínimo é de 3 meses..." }
+  perguntas: [],
 
   // Galeria (página Sobre). Coloque as fotos em img/galeria/.
   // Exemplo: { foto: "img/galeria/01.jpg", alt: "Vê gravando conteúdo com cliente", legenda: "Gravação no estúdio" }

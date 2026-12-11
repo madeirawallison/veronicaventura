@@ -71,6 +71,154 @@
     });
   });
 
+  function linkInsta(usuario, texto) {
+    var a = el("a", null, texto);
+    a.href = "https://www.instagram.com/" + String(usuario).replace(/^@/, "") + "/";
+    a.target = "_blank"; a.rel = "noopener";
+    a.appendChild(el("span", "sr-only", " (abre em nova aba)"));
+    return a;
+  }
+  function mostrarBloco(nome) {
+    $$('[data-bloco="' + nome + '"]').forEach(function (b) { b.hidden = false; });
+  }
+
+  /* ---------- Números da trajetória ---------- */
+  var nums = C.numeros || [];
+  if (nums.length) {
+    $$('[data-lista="numeros"]').forEach(function (dl) {
+      nums.forEach(function (n) {
+        var d = el("div", "numero");
+        d.appendChild(el("dt", null, n.rotulo));
+        d.appendChild(el("dd", null, n.valor));
+        dl.appendChild(d);
+      });
+      dl.hidden = false;
+    });
+  }
+
+  /* ---------- Marcas que confiam ---------- */
+  var marcas = C.marcas || [];
+  if (marcas.length) {
+    $$('[data-lista="marcas"]').forEach(function (ul) {
+      marcas.forEach(function (m) {
+        var li = el("li", "marca-item");
+        if (m.logo) {
+          var im = new Image(); im.src = m.logo; im.alt = m.nome || ""; im.loading = "lazy";
+          li.appendChild(im);
+        } else li.appendChild(el("span", "marca-texto", m.nome));
+        ul.appendChild(li);
+      });
+    });
+    mostrarBloco("marcas");
+  }
+
+  /* ---------- Portfólio: perfis ---------- */
+  var perfis = C.perfis || [];
+  if (perfis.length) {
+    $$('[data-lista="perfis"]').forEach(function (ul) {
+      perfis.forEach(function (p) {
+        var li = el("li", "perfil revelar");
+        var cab = el("div", "perfil-cabeca");
+        var av = el("div", "perfil-avatar");
+        if (p.avatar) { var im = new Image(); im.src = p.avatar; im.alt = ""; im.loading = "lazy"; av.appendChild(im); }
+        else { av.textContent = (p.nome || p.usuario || "?").charAt(0); av.setAttribute("aria-hidden", "true"); }
+        cab.appendChild(av);
+        var id = el("div", "perfil-id");
+        id.appendChild(el("h4", null, "@" + p.usuario));
+        if (p.seguidores) {
+          var seg = el("p", "perfil-seg");
+          seg.appendChild(el("strong", null, p.seguidores));
+          seg.appendChild(document.createTextNode(" seguidores"));
+          id.appendChild(seg);
+        }
+        cab.appendChild(id);
+        li.appendChild(cab);
+        if (p.nicho) li.appendChild(el("p", "perfil-nicho", p.nicho));
+        if (p.nome) li.appendChild(el("p", "perfil-nome", p.nome));
+        if (p.bio) li.appendChild(el("p", "perfil-bio", p.bio));
+        var posts = (p.posts || []).slice(0, 3);
+        if (posts.length) {
+          var g = el("div", "perfil-posts");
+          posts.forEach(function (src) {
+            var im = new Image(); im.src = src; im.alt = ""; im.loading = "lazy"; g.appendChild(im);
+          });
+          li.appendChild(g);
+        }
+        var a = linkInsta(p.usuario, "Ver perfil");
+        a.className = "link-seta perfil-link";
+        a.insertBefore(el("span", "sr-only", "@" + p.usuario + ": "), a.firstChild);
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+    });
+    mostrarBloco("perfis");
+    mostrarBloco("portfolio");
+  }
+
+  /* ---------- Portfólio: vídeos por nicho ---------- */
+  var videos = (C.videos || []).filter(function (v) { return v && (v.arquivo || v.link); });
+  var vdlg = $("#video-dialog"), vOrigem = null;
+  if (videos.length) {
+    $$('[data-lista="videos"]').forEach(function (ul) {
+      videos.forEach(function (v) {
+        var li = el("li", "revelar");
+        var rotulo = [v.nicho, v.titulo].filter(Boolean).join(": ");
+        var alvo;
+        if (v.arquivo && vdlg && vdlg.showModal) {
+          alvo = el("button", "video-item"); alvo.type = "button";
+          alvo.setAttribute("aria-label", "Assistir vídeo: " + rotulo);
+          alvo.addEventListener("click", function () {
+            vOrigem = alvo;
+            var vid = $("video", vdlg);
+            vid.src = v.arquivo;
+            $("figcaption", vdlg).textContent = rotulo;
+            vdlg.showModal();
+            var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+          });
+        } else {
+          alvo = el("a", "video-item");
+          alvo.href = v.link || v.arquivo; alvo.target = "_blank"; alvo.rel = "noopener";
+          alvo.setAttribute("aria-label", "Assistir vídeo no Instagram: " + rotulo + " (abre em nova aba)");
+        }
+        if (v.capa) { var im = new Image(); im.src = v.capa; im.alt = ""; im.loading = "lazy"; alvo.appendChild(im); }
+        else { var q = el("span", "video-provisorio", "Vê"); q.setAttribute("aria-hidden", "true"); alvo.appendChild(q); }
+        var play = el("span", "video-play"); play.setAttribute("aria-hidden", "true");
+        alvo.appendChild(play);
+        var leg = el("span", "video-legenda"); leg.setAttribute("aria-hidden", "true");
+        if (v.nicho) leg.appendChild(el("strong", null, v.nicho));
+        if (v.titulo) leg.appendChild(el("span", null, v.titulo));
+        alvo.appendChild(leg);
+        li.appendChild(alvo); ul.appendChild(li);
+      });
+    });
+    mostrarBloco("videos");
+    mostrarBloco("portfolio");
+  }
+  if (vdlg) {
+    // Para o vídeo e devolve o foco. Chamado no botão, no clique fora e no Esc (evento close).
+    var limparVideo = function () {
+      var vid = $("video", vdlg);
+      if (vid.getAttribute("src")) { vid.pause(); vid.removeAttribute("src"); vid.load(); }
+      if (vOrigem) { vOrigem.focus(); vOrigem = null; }
+    };
+    var fecharVideo = function () { if (vdlg.open) vdlg.close(); limparVideo(); };
+    $(".lightbox-fechar", vdlg).addEventListener("click", fecharVideo);
+    vdlg.addEventListener("click", function (e) { if (e.target === vdlg) fecharVideo(); });
+    vdlg.addEventListener("close", limparVideo);
+  }
+
+  /* ---------- Perguntas extras (Contato) ---------- */
+  var pergs = C.perguntas || [];
+  $$('[data-lista="perguntas"]').forEach(function (faq) {
+    pergs.forEach(function (q) {
+      if (!q || !q.pergunta) return;
+      var d = el("details");
+      d.appendChild(el("summary", null, q.pergunta));
+      d.appendChild(el("p", null, q.resposta || ""));
+      faq.appendChild(d);
+    });
+  });
+
   /* ---------- Resultados ---------- */
   var res = C.resultados || [];
   if (res.length) {
@@ -84,6 +232,10 @@
         quem.appendChild(el("strong", null, r.nome));
         var extra = [r.negocio, r.cidade].filter(Boolean).join(", ");
         if (extra) quem.appendChild(document.createTextNode(" · " + extra));
+        if (r.instagram) {
+          quem.appendChild(document.createTextNode(" · "));
+          quem.appendChild(linkInsta(r.instagram, "@" + r.instagram));
+        }
         cap.appendChild(quem); f.appendChild(cap); lista.appendChild(f);
       });
     });

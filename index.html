@@ -71,6 +71,8 @@
             <a class="btn btn-linha" href="servicos.html">Ver os serviços</a>
           </div>
           <p class="hero-nota">Conversa pelo WhatsApp, sem compromisso.</p>
+          <!-- Preenchido por js/main.js a partir de SITE_CONFIG.numeros (some se vazio) -->
+          <dl class="numeros" data-lista="numeros" hidden></dl>
         </div>
         <div class="hero-foto">
           <!-- Foto: js/config.js (imagens.hero) -->
@@ -91,6 +93,14 @@
         <span>Estratégia</span><span>Conteúdo</span><span>Gestão</span><span>Posicionamento</span><span>Feito é melhor que perfeito</span>
       </div>
     </div>
+
+    <!-- Preenchido por js/main.js a partir de SITE_CONFIG.marcas (some se vazio) -->
+    <section class="marcas" data-bloco="marcas" aria-labelledby="marcas-titulo" hidden>
+      <div class="container marcas-inner">
+        <h2 id="marcas-titulo" class="marcas-titulo">Marcas que confiam na Vê</h2>
+        <ul class="marcas-lista" data-lista="marcas"></ul>
+      </div>
+    </section>
 
     <section class="secao manifesto" id="manifesto" aria-labelledby="manifesto-titulo">
       <div class="container estreito">
@@ -169,6 +179,33 @@
       </div>
     </section>
 
+    <!-- Preenchido por js/main.js a partir de SITE_CONFIG.perfis e SITE_CONFIG.videos (some se os dois estiverem vazios) -->
+    <section class="secao portfolio" id="portfolio" data-bloco="portfolio" aria-labelledby="portfolio-titulo" hidden>
+      <div class="container">
+        <div class="cabeca-secao">
+          <p class="sobretitulo">Portfólio</p>
+          <h2 id="portfolio-titulo" class="titulo-lg">Marcas que já estão sendo <em class="ver">vistas</em>.</h2>
+          <p class="texto-apoio">Perfis que a Vê cuida e conteúdos produzidos para cada nicho.</p>
+        </div>
+        <div data-bloco="perfis" hidden>
+          <h3 class="subtitulo subtitulo-topo">Perfis que a Vê cuida</h3>
+          <ul class="perfis" data-lista="perfis"></ul>
+        </div>
+        <div data-bloco="videos" hidden>
+          <h3 class="subtitulo">Vídeos por nicho</h3>
+          <ul class="videos" data-lista="videos"></ul>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox video-dialog" id="video-dialog" aria-label="Vídeo">
+      <button class="lightbox-fechar" type="button" aria-label="Fechar vídeo">×</button>
+      <figure>
+        <video controls playsinline preload="none"></video>
+        <figcaption></figcaption>
+      </figure>
+    </dialog>
+
     <section class="secao provas" aria-labelledby="provas-titulo">
       <div class="container">
         <div class="cabeca-secao">
@@ -179,7 +216,7 @@
         <!-- Preenchido por js/main.js a partir de SITE_CONFIG.eventos -->
         <ul class="eventos" data-lista="eventos" data-nivel="4"></ul>
         <div class="bloco-resultados" data-bloco="resultados" hidden>
-          <h3 class="subtitulo">Resultados de clientes</h3>
+          <h3 class="subtitulo">O que as clientes dizem</h3>
           <div class="resultados" data-lista="resultados"></div>
         </div>
         <p class="provas-insta">
