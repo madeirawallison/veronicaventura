@@ -1,21 +1,21 @@
-# Site Verônica Ventura
+# Site Agência Vê.R (Verônica Ventura)
 
-Site institucional da Verônica Ventura (@veronicaventura.mkt), plano Profissional: 5 páginas. HTML, CSS e JS puros, sem build.
+Site da Agência Vê.R, agência de marketing da Verônica Ventura. Página única, direta, na identidade nova da marca. HTML, CSS e JS puros, sem build.
 
-- `index.html`, `servicos.html`, `metodo.html`, `sobre.html`, `contato.html`: as 5 páginas (procure os comentários `EDITAR`).
-  O cabeçalho e o rodapé se repetem nas 5: ao mudar o menu ou o rodapé, mude em todas.
-  O endereço base (`madeirawallison.github.io/veronicaventura`) está no `<head>` de cada página e no `sitemap.xml`.
-- `js/config.js`: WhatsApp, Instagram, mensagens, fotos, eventos, depoimentos (resultados), galeria e os blocos de prova: números, marcas, perfis (portfólio), vídeos por nicho e perguntas extras. Bloco com lista vazia não aparece no site. **Comece por aqui.**
-- `css/style.css`: estilos e tokens (paleta, tipografia, espaçamento base 4).
-- `MARCA.md`: identidade visual e tom de voz.
-- `PROPOSTA.md`: ideia, estrutura e o que falta a cliente mandar.
+- `index.html`: o site inteiro, em seções (topo com 2 caminhos, marcas, "Se você se identifica", serviços, portfólio, como funciona, fundadora, dúvidas, contato). Procure os comentários `EDITAR`.
+  O endereço base (`madeirawallison.github.io/veronicaventura`) está no `<head>` e no `sitemap.xml`.
+- `js/config.js`: WhatsApp, Instagram, mensagens de cada botão, foto da fundadora, eventos e os blocos de prova: números, marcas, perfis (portfólio), vídeos, depoimentos (resultados) e perguntas extras. Com `rascunho: true` os blocos sem material aparecem como "Espaço reservado"; com `false`, bloco vazio some. **Comece por aqui.**
+- `css/style.css`: estilos e tokens (paleta oficial, tipografia, espaçamento base 4).
+- `img/marca/`: logo e símbolo (PNG extraídos da apresentação; trocar pelos vetoriais quando chegarem).
+- `MARCA.md`: como a identidade foi aplicada.
+- `PROPOSTA.md`: estrutura e o que falta a cliente mandar.
 - `og/og-card.html`: fonte da imagem de compartilhamento `img/og.png`.
-- `capturas/`: capturas das 5 páginas em 1440 e 600 px.
+- `capturas/`: captura da página inteira em 1440 px.
 
 ## Regerar a imagem de compartilhamento
 
 ```powershell
-& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=5000 --window-size=1200,630 --screenshot="$PWD\img\og.png" "file:///$PWD/og/og-card.html"
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=6000 --window-size=1200,630 --screenshot="$PWD\img\og.png" "file:///$PWD/og/og-card.html"
 ```
 
 Layout e desenvolvimento por @twestrategiadigital.

@@ -1,109 +1,43 @@
-# Verônica Ventura · Marca
+# Agência Vê.R · Identidade no site
 
-Documento de identidade do site institucional da Verônica Ventura (@veronicaventura.mkt).
-Criado pela TW Estratégia Digital em dezembro de 2026.
+Base: apresentação "Construção de Marca Agência Vê.R" (dezembro de 2026, projeto de identidade por terceiros). Este arquivo registra como a identidade foi aplicada no site.
 
-## 1. Conceito: "A gente faz ver"
+## Conceito
 
-A bio dela já carrega a ideia mais forte da marca:
+**"Onde sua essência ganha luz."** A Vê.R existe para clarear o que está confuso e potencializar o que já existe. Toda empresa carrega uma potência que nem sempre consegue enxergar sozinha: primeiro é preciso enxergar, depois transformar a percepção em movimento.
 
-> Sua marca tem algo a mostrar. A gente faz ver.
+Frases da marca usadas no site: "Enxergar além muda tudo.", "Além do visível.", "Onde sua essência ganha luz."
 
-O problema da cliente da Vê não é falta de qualidade. É falta de visibilidade da qualidade que já existe. A profissional da beleza que atende bem, cobra pouco e posta muito sem retorno não precisa de mais post: precisa ser **vista do jeito certo**.
+## Nome e assinatura
 
-Por isso o conceito é o **olhar**. Tudo na marca gira em torno de enxergar, focar e revelar:
+- Nome: **Agência Vê.R** (logotipo "agência vê.r"; assinatura completa "vê.r Agência de Marketing" + símbolo).
+- Arquivos em `img/marca/` (extraídos da apresentação, PNG transparente): `logo-agencia-*`, `logo-ver-*`, `simbolo-*`, nas versões azul e creme.
+- **Pedir à agência de design os arquivos vetoriais (SVG ou PDF) do logo e do símbolo** para trocar os PNG.
 
-- **O visor.** O elemento gráfico assinatura são os quatro cantos de enquadramento, como no visor de uma câmera. Eles aparecem em volta das fotos, dos números das etapas e da palavra "ver" no título. A mensagem silenciosa: "a Vê coloca o seu negócio em foco".
-- **A palavra "ver" em destaque.** Sempre em itálico e na cor terracota. É o momento de virada de cada frase.
-- **Vê = ver.** O apelido dela ("Pode me chamar de Vê") é também o verbo da promessa. A marca assume esse trocadilho com elegância, sem forçar.
+## Paleta (oficial)
 
-### Promessa
-
-Fazer o valor de um negócio ficar visível para quem compra.
-
-### Pilares (vindos da bio)
-
-**Estratégia · Conteúdo · Gestão.** Toda seção do site responde a um deles.
-
-## 2. Tom de voz
-
-A Vê fala como uma estrategista que é também amiga de confiança: direta, calorosa e sem jargão.
-
-| Ela é | Ela não é |
-| --- | --- |
-| Direta: "Você não precisa postar mais." | Agressiva ou de "guru" |
-| Próxima: trata por "você", usa "a gente" | Informal demais ou cheia de gírias |
-| Segura: afirma com base em método | Arrogante ou promessa de milagre |
-| Humana: fala de fé, bastidor, rotina | Distante ou corporativa |
-
-Regras práticas:
-
-- Frases curtas. Uma ideia por frase.
-- Começar pela dor da cliente, terminar no próximo passo.
-- Nunca prometer número de seguidores. A métrica é cliente chamando.
-- Sem travessão (o dono da TW acha que parece texto de IA). Usar ponto, vírgula ou dois-pontos.
-- Sempre em português do Brasil.
-
-Frases âncora da marca (vindas do Instagram dela):
-
-- "Seu Instagram é uma extensão do seu negócio."
-- "Número de seguidor não é métrica de sucesso."
-- "Não te falta tempo, te falta gestão."
-- "Feito é melhor que perfeito."
-
-## 3. Paleta
-
-Tirada das cores que já aparecem nas fotos e posts dela (azul-marinho, terracota, off-white e verde-petróleo) e organizada para passar em contraste WCAG AA.
-
-| Token | Cor | Uso |
+| Nome | Hex | Uso no site |
 | --- | --- | --- |
-| `--marinho` | `#0F1B2D` | Texto principal, fundos escuros, autoridade |
-| `--marinho-2` | `#17263B` | Cartões sobre fundo marinho |
-| `--petroleo` | `#1E5A5C` | Seções de destaque, método |
-| `--terracota` | `#A4512F` | A palavra "ver", ênfases, botão secundário |
-| `--pessego` | `#E8B38F` | Ênfase sobre fundo escuro (substitui a terracota) |
-| `--off` | `#F6F1EA` | Fundo principal claro |
-| `--areia` | `#ECE3D6` | Fundo alternado, cartões |
-| `--tinta-suave` | `#4A5263` | Texto de apoio sobre claro |
+| Eletric Azul | `#001960` | Topo, hero, "Como funciona", rodapé, títulos dos serviços |
+| Off-white amarelado | `#FFFCE9` | Fundo principal e texto sobre azul e café |
+| Demitasse | `#2D201C` | "Se você se identifica", contato final, texto corrido |
 
-Contrastes conferidos:
+Apoio: `#F5EFD6` (creme mais fechado, para alternar seções), `#5E5550` (texto suave sobre creme, contraste AA), `#2E4BFF` só no brilho decorativo.
 
-- Marinho sobre off-white: 15,3:1
-- Texto suave sobre off-white: 7,0:1
-- Terracota sobre off-white: 4,9:1 (texto normal AA)
-- Terracota sobre areia: 4,4:1 (só para texto grande, como títulos)
-- Branco sobre petróleo: 7,9:1
-- Pêssego sobre marinho: 9,2:1
-- Branco sobre terracota: 5,5:1
+## Tipografia
 
-O WhatsApp verde não entra na paleta. O botão de WhatsApp usa a cor da marca com o ícone, para o site não parecer genérico.
+- Oficiais: **Argento** (sem serifa, estrutura) e **Brenco** (serifada, personalidade).
+- No site, enquanto não houver licença web das oficiais: **Urbanist** (no lugar da Argento) e **Instrument Serif** (no lugar da Brenco), ambas do Google Fonts. Para trocar, basta mudar `--f-sans` e `--f-serif` em `css/style.css`.
+- Títulos: serifada em caixa alta + palavra em itálico (ex.: "ENXERGAR ALÉM / *muda tudo.*").
 
-## 4. Tipografia
+## Elemento assinatura: a luz
 
-- **Títulos: Fraunces** (serifada com itálico expressivo). Elegância editorial, como nos posts dela que misturam serifa fina com itálico ("É o Ambiente", "Mudou").
-- **Texto: Manrope** (sem serifa geométrica e humana). Leitura confortável no celular.
+O brilho azul desfocado da apresentação virou a classe `.luz` (gradiente radial com desfoque) no topo, em "Como funciona" e no contato final. É decorativo (`aria-hidden`).
 
-Escala fluida com `clamp()`: o título do hero vai de 40 px no celular a 96 px no desktop.
+## Tom de voz
 
-Regras:
+Direto, próximo e seguro. Frases curtas. "A gente" no lugar de "nós". Sem travessão. A agência fala no coletivo; a Verônica aparece como fundadora.
 
-- Itálico da Fraunces só para a palavra de virada (normalmente "ver", "mostrar", "você").
-- Rótulos pequenos (sobretítulos) em Manrope, caixa alta, espaçamento de 0,14 em.
+## Acessibilidade
 
-## 5. Elementos gráficos
-
-- **Cantos de visor** (`.visor`): quatro cantos de 2 px nas bordas de fotos e números.
-- **Monograma "Vê"**: em Fraunces itálico, usado no favicon, nos espaços de foto provisórios e no fechamento.
-- **Linha de foco**: um sublinhado terracota fino que "acende" em links e no menu.
-- **Granulado suave** no fundo marinho para dar textura de fotografia.
-
-## 6. Espaçamento
-
-Base 4 px, nos tokens `--s-1` (4 px) até `--s-32` (128 px). Nenhuma medida solta no CSS fora desses tokens, exceto bordas de 1 a 2 px.
-
-## 7. Fotografia (quando a cliente mandar)
-
-- Ela em ambiente real de trabalho: reunião, evento, notebook, celular na mão.
-- Luz natural, tons quentes, roupas em marinho, branco ou terra.
-- Evitar fundo de banco de imagens. Bastidor real vale mais.
-- Formatos: retrato vertical 4:5 para o hero e o "sobre"; horizontal 3:2 para eventos.
+Contraste AA em todas as combinações de texto, foco visível azul claro (`#6F86FF`), alvos de 44 px, menu mobile com Esc e foco preso, `prefers-reduced-motion`.

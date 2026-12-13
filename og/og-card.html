@@ -2,34 +2,23 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Cartão Open Graph · Verônica Ventura</title>
-<!-- Fonte do img/og.png. Para regerar: Chrome headless com --window-size=1200,630 --screenshot (ver README.md). -->
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Urbanist:wght@500;600&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body {
-    background: #0F1B2D; color: #F6F1EA; font-family: "Manrope", sans-serif; position: relative;
-    background-image: radial-gradient(70% 90% at 90% 0%, rgba(30,90,92,.7), transparent 60%), radial-gradient(60% 70% at 0% 110%, rgba(164,81,47,.5), transparent 60%);
-  }
-  .visor { position: absolute; inset: 40px; background:
-    linear-gradient(#E8B38F,#E8B38F) top left/48px 3px no-repeat, linear-gradient(#E8B38F,#E8B38F) top left/3px 48px no-repeat,
-    linear-gradient(#E8B38F,#E8B38F) top right/48px 3px no-repeat, linear-gradient(#E8B38F,#E8B38F) top right/3px 48px no-repeat,
-    linear-gradient(#E8B38F,#E8B38F) bottom left/48px 3px no-repeat, linear-gradient(#E8B38F,#E8B38F) bottom left/3px 48px no-repeat,
-    linear-gradient(#E8B38F,#E8B38F) bottom right/48px 3px no-repeat, linear-gradient(#E8B38F,#E8B38F) bottom right/3px 48px no-repeat; }
-  .conteudo { position: absolute; left: 96px; right: 96px; top: 104px; }
-  .rot { font-size: 20px; letter-spacing: .16em; text-transform: uppercase; color: #E8B38F; font-weight: 700; margin: 0 0 28px; }
-  h1 { font-family: "Fraunces", serif; font-weight: 350; font-size: 84px; line-height: 1; letter-spacing: -.03em; margin: 0; }
-  em { color: #E8B38F; font-weight: 300; }
-  .rodape { position: absolute; left: 96px; bottom: 88px; font-family: "Fraunces", serif; font-size: 30px; }
-  .rodape span { font-family: "Manrope", sans-serif; font-size: 20px; opacity: .8; margin-left: 16px; }
+  body { background: #001960; color: #FFFCE9; font-family: "Urbanist", sans-serif; position: relative; }
+  .luz { position: absolute; width: 560px; height: 560px; right: -60px; top: -40px; border-radius: 50%; filter: blur(24px);
+    background: radial-gradient(circle, rgba(255,255,255,.95) 0, rgba(196,207,255,.55) 22%, rgba(46,75,255,.28) 46%, transparent 68%); }
+  .logo { position: absolute; left: 80px; top: 72px; height: 34px; }
+  h1 { position: absolute; left: 80px; top: 190px; margin: 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 132px; line-height: .86; }
+  h1 span { text-transform: uppercase; display: block; }
+  h1 em { display: block; padding-left: 80px; }
+  p { position: absolute; left: 80px; bottom: 64px; margin: 0; font-size: 22px; letter-spacing: .16em; text-transform: uppercase; opacity: .8; }
 </style>
 </head>
 <body>
-  <div class="visor"></div>
-  <div class="conteudo">
-    <p class="rot">Estratégia · Conteúdo · Gestão</p>
-    <h1>Sua marca tem algo a mostrar. A&nbsp;gente faz <em>ver</em>.</h1>
-  </div>
-  <p class="rodape">Verônica Ventura <span>@veronicaventura.mkt</span></p>
+  <span class="luz"></span>
+  <img class="logo" src="../img/marca/logo-agencia-creme.png" alt="">
+  <h1><span>Enxergar além</span><em>muda tudo.</em></h1>
+  <p>Agência de marketing · Belo Horizonte · Brasil</p>
 </body>
 </html>
