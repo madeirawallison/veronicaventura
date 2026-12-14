@@ -1,9 +1,14 @@
 # Site Agência Vê.R (Verônica Ventura)
 
-Site da Agência Vê.R, agência de marketing da Verônica Ventura. Página única, direta, na identidade nova da marca. HTML, CSS e JS puros, sem build.
+Site da Agência Vê.R, agência de marketing da Verônica Ventura, em https://veronicaventura.com.br. HTML, CSS e JS puros, sem build.
+
+- **Raiz (index.html)**: página provisória "em construção" com WhatsApp e Instagram.
+- **homologacao/**: o site completo em aprovação, fora do Google (noindex e robots.txt). Ao lançar: mover o conteúdo de homologacao/ para a raiz, tirar o noindex, trocar /homologacao/ por / no head e no 404.html e liberar no robots.txt.
+
+Dentro de homologacao/:
 
 - `index.html`: o site inteiro, em seções (topo com 2 caminhos, marcas, "Se você se identifica", serviços, portfólio, como funciona, fundadora, dúvidas, contato). Procure os comentários `EDITAR`.
-  O endereço base (`madeirawallison.github.io/veronicaventura`) está no `<head>` e no `sitemap.xml`.
+  O endereço (`veronicaventura.com.br/homologacao/`) está no `<head>`.
 - `js/config.js`: WhatsApp, Instagram, mensagens de cada botão, foto da fundadora, eventos e os blocos de prova: números, marcas, perfis (portfólio), vídeos, depoimentos (resultados) e perguntas extras. Com `rascunho: true` os blocos sem material aparecem como "Espaço reservado"; com `false`, bloco vazio some. **Comece por aqui.**
 - `css/style.css`: estilos e tokens (paleta oficial, tipografia, espaçamento base 4).
 - `img/marca/`: logo e símbolo (PNG extraídos da apresentação; trocar pelos vetoriais quando chegarem).

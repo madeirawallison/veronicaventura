@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /homologacao/
 
-Sitemap: https://madeirawallison.github.io/veronicaventura/sitemap.xml
+Sitemap: https://veronicaventura.com.br/sitemap.xml
